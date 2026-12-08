@@ -1,0 +1,9 @@
+{
+  "name": "Project Hub",
+  "short_name": "ProjectHub",
+  "description": "로컬 및 Docker 프로젝트 통합 실행·모니터링 대시보드",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#0f172a"
+}

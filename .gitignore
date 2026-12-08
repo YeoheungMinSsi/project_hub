@@ -1,0 +1,5 @@
+node_modules/
+dist/
+.project-hub-token
+project-hub.config.json
+.DS_Store
